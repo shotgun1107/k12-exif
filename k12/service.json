@@ -11,5 +11,6 @@
   },
   "data": {"kind": "none"},
   "health": {"path": "/healthz", "version_path": "/version"},
+  "domains": [{"kind":"sub","name":"exif.kimimrom.com"}],
   "read": {"logs": false, "metrics": false}
 }
