@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 136">
+ <defs>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dy="5" stdDeviation="4" flood-color="#183d35" flood-opacity=".16"/></filter>
+  <clipPath id="frame"><rect x="46" y="30" width="102" height="74" rx="4"/></clipPath>
+ </defs>
+ <g filter="url(#shadow)">
+  <g transform="rotate(-14 80 60)"><rect x="22" y="15" width="111" height="91" rx="8" fill="white"/><rect x="29" y="22" width="97" height="72" rx="4" fill="#9cd8ca"/><path d="M29 84 55 45l32 49H29" fill="#53ad9c"/></g>
+  <g transform="rotate(9 97 65)">
+   <rect x="39" y="23" width="116" height="96" rx="9" fill="white"/>
+   <g clip-path="url(#frame)">
+    <rect width="155" height="110" fill="#cdece7"/><circle cx="118" cy="50" r="12" fill="#ffa35c"/>
+    <path d="M40 96 81 50l54 60H40" fill="#59b9a1"/><path d="m67 66 14-16 13 15-10-4-5 6-5-5" fill="white"/>
+    <path d="M45 83Q70 76 97 91L130 63l26 26v20H45" fill="#107465"/>
+   </g>
+  </g>
+ </g>
+ <path d="M153 21l6-10m0 17 11-3M20 107l-9 5" stroke="#179580" stroke-linecap="round" stroke-width="3"/>
+</svg>

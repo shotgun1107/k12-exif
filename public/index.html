@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; img-src 'self' blob:; script-src 'self'; style-src 'self'">
+  <title>EXIF 읽기</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="vendor/exifr.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <strong><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="currentColor"/><path d="M16 1 7 17m22-9H11m18 16L20 8m-4 23 9-16M3 24h18M3 8l9 16" stroke="white" stroke-width="2" fill="none"/></svg>EXIF 읽기</strong>
+  <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6v6q1 7 9 10 8-3 9-10V6Z M8 12l3 3 5-6"/></svg>사진은 서버로 전송되지 않습니다</span>
+</header>
+<main>
+  <section id="intro">
+    <h1>사진 속 촬영 정보 읽기</h1>
+    <p>카메라 설정부터 촬영 시각과 위치까지, 브라우저에서 바로 확인하세요.</p>
+  </section>
+  <input id="file" type="file" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" hidden>
+  <button id="drop" type="button">
+    <img src="photos.svg" alt="" width="180" height="136">
+    <b>사진을 여기에 끌어다 놓으세요</b>
+    <span class="primary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-9 5-4 5 4M4 14v6h16v-6"/></svg>사진 선택</span>
+    <small>JPG · PNG · WebP</small>
+  </button>
+  <p id="message" role="status"></p>
+  <section id="result" hidden>
+    <div class="heading"><h1 id="name"></h1><button id="change">다른 사진 선택</button></div>
+    <div class="grid">
+      <div>
+        <img id="preview" alt="선택한 사진 미리보기">
+        <button id="save" class="primary">메타데이터 제거본 다운로드</button>
+        <small>새 JPEG로 저장합니다. 화질이 달라질 수 있으며 투명한 부분은 흰색으로 바뀝니다.</small>
+      </div>
+      <div>
+        <h2>촬영 정보 <span id="warning" hidden>⚠ GPS 위치 정보 포함</span></h2>
+        <table aria-label="촬영 정보"><tbody id="summary"></tbody></table>
+        <details><summary>전체 태그 <span id="count"></span></summary>
+          <table aria-label="전체 태그"><tbody id="tags"></tbody></table>
+        </details>
+      </div>
+    </div>
+  </section>
+  <noscript>사진을 읽으려면 자바스크립트를 켜 주세요.</noscript>
+</main>
+</body>
+</html>
