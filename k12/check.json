@@ -1,0 +1,5 @@
+{
+  "tests": [["python3", "-B", "test_server.py"], ["node", "--check", "public/app.js"], ["node", "--test", "test.mjs"]],
+  "locks": [],
+  "migration_check": null
+}

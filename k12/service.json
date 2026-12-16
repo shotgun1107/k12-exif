@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "service_id": "exif",
+  "runtime": {
+    "profile": "static",
+    "command": [],
+    "port": 8080,
+    "memory_mib": 128,
+    "cpu": 1,
+    "pids": 32
+  },
+  "data": {"kind": "none"},
+  "health": {"path": "/healthz", "version_path": "/version"},
+  "read": {"logs": false, "metrics": false}
+}
